@@ -1,0 +1,9 @@
+{
+  "dotnet.defaultSolution": "RentaVehiculos.sln",
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true,
+    "**/node_modules": true
+  }
+}
